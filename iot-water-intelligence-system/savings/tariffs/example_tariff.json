@@ -1,0 +1,32 @@
+{
+  "municipality": "Example Municipality",
+  "financial_year": "2024/2025",
+  "currency": "ZAR",
+  "tiers": [
+    {
+      "min_m3": 0,
+      "max_m3": 6,
+      "rate_per_m3": 0.0
+    },
+    {
+      "min_m3": 6,
+      "max_m3": 10,
+      "rate_per_m3": 12.45
+    },
+    {
+      "min_m3": 10,
+      "max_m3": 15,
+      "rate_per_m3": 18.9
+    },
+    {
+      "min_m3": 15,
+      "max_m3": 30,
+      "rate_per_m3": 24.35
+    },
+    {
+      "min_m3": 30,
+      "max_m3": null,
+      "rate_per_m3": 31.8
+    }
+  ]
+}

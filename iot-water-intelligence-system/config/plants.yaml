@@ -1,0 +1,8 @@
+plants:
+  - plant_id: mall_plant
+    plant_name: Mall Water Treatment Plant
+    broker_host: 
+    broker_port: 
+    municipality: City of Tshwane
+    tariff_file: savings/tariffs/tshwane_2024.json
+    timezone: Africa/Johannesburg
